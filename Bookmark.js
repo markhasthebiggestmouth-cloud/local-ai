@@ -52,7 +52,7 @@
     border:1px solid #dddddd;
     border-radius:14px;
     box-shadow:0 8px 30px rgba(0,0,0,.18);
-    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+    font-family: ui-monospace, 'Cascadia Code', 'Source Code Pro', Menlo, Consolas, monospace;
     display:flex;
     flex-direction:column;
     overflow:hidden;
